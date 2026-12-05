@@ -1,0 +1,10 @@
+{
+  "schema": "synth.project/v2",
+  "name": "camelina-plot",
+  "domain": "made_world",
+  "entity_iri": "https://qualia.poiesis.org/entities/camelina-plot",
+  "entry_source": "source/camelina-plot.vibe",
+  "actuation_source": "source/actuation.vibe",
+  "manifest": "manifest.q42.yaml",
+  "license": "CC-BY-NC-ND-4.0"
+}
